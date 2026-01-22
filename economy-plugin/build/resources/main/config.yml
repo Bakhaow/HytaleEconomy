@@ -1,0 +1,22 @@
+economy:
+  currency:
+    symbol: "$"
+    name: "Coins"
+    format: "#,##0.00"
+  
+  accounts:
+    starting-balance: 1000.0
+    max-balance: 999999999.0
+  
+  storage:
+    enabled: true
+    save-interval: 300  # 5 minutes
+    auto-save-on-transaction: false
+  
+  transactions:
+    max-pay-amount: 100000.0
+  
+  baltop:
+    page-size: 10
+    highlight-color: "#00FFFF"
+

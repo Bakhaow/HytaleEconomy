@@ -1,0 +1,11 @@
+{
+  "Group": "bakhaow.economy",
+  "Name": "Economy",
+  "Version": "1.0.0",
+  "Main": "bakhaow.economy.EconomyPlugin",
+  "Description": "Economy plugin providing currency, /balance and /pay commands, and Vault storage integration",
+  "Depends": [
+    "bakhaow.vault:Vault"
+  ]
+}
+
